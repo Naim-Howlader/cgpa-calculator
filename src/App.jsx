@@ -197,6 +197,9 @@ export default function App() {
             </div>
           )}
         </div>
+        <footer className="mt-12 text-center text-xs text-muted-foreground opacity-80">
+          © 2026 Naim Howlader. All rights reserved.
+        </footer>
       </main>
     </RootLayout>
   );
